@@ -1,38 +1,92 @@
-export function H1({ children }: { children: React.ReactNode }) {
+import { cn } from "@/lib/utils";
+
+export function H1({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: any;
+}) {
   return (
-    <h1 className="scroll-m-20 text-center text-4xl font-extrabold tracking-tight text-balance w-fit">
+    <h1
+      className={cn(
+        "scroll-m-20 text-4xl font-extrabold tracking-tight text-balance w-fit",
+        className
+      )}
+    >
       {children}
     </h1>
   );
 }
 
-export function H2({ children }: { children: React.ReactNode }) {
+export function H2({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: any;
+}) {
   return (
-    <h2 className="scroll-m-20 border-b pb-2 text-3xl font-semibold tracking-tight first:mt-0  w-fit">
+    <h2
+      className={cn(
+        "scroll-m-20 text-3xl font-semibold tracking-tight first:mt-0  w-fit",
+        className
+      )}
+    >
       {children}
     </h2>
   );
 }
 
-export function H3({ children }: { children: React.ReactNode }) {
+export function H3({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: any;
+}) {
   return (
-    <h3 className="scroll-m-20 text-2xl font-semibold tracking-tight w-fit">
+    <h3
+      className={cn(
+        "scroll-m-20 text-2xl font-semibold tracking-tight w-fit",
+        className
+      )}
+    >
       {children}
     </h3>
   );
 }
 
-export function H4({ children }: { children: React.ReactNode }) {
+export function H4({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: any;
+}) {
   return (
-    <h4 className="scroll-m-20 text-xl font-semibold tracking-tight w-fit">
+    <h4
+      className={cn(
+        "scroll-m-20 text-xl font-semibold tracking-tight w-fit",
+        className
+      )}
+    >
       {children}
     </h4>
   );
 }
 
-export function P({ children }: { children: React.ReactNode }) {
+export function P({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: any;
+}) {
   return (
-    <p className="leading-7 [&:not(:first-child)]:mt-6 w-fit">{children}</p>
+    <p className={cn("leading-7 [&:not(:first-child)]:mt-6 w-fit", className)}>
+      {children}
+    </p>
   );
 }
 
